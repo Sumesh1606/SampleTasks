@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <include
+        android:id="@+id/toolbarInclude"
+        layout="@layout/toolbar_with_back"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="20dp"
+            android:paddingBottom="30dp">
+
+            <TextView
+                android:id="@+id/tvHeading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Test Ambient Noise Level"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/textPrimary" />
+
+            <TextView
+                android:id="@+id/tvSubtext"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Before you can start the call we will have to check your ambient noise level."
+                android:textColor="@color/textSecondary"
+                android:layout_marginTop="6dp"
+                android:textSize="15sp" />
+
+            <ImageView
+                android:id="@+id/ivGauge"
+                android:layout_width="match_parent"
+                android:layout_height="260dp"
+                android:layout_marginTop="30dp"
+                android:src="@drawable/ic_gauge_placeholder"
+                android:contentDescription="noise gauge"
+                android:scaleType="centerInside" />
+
+            <TextView
+                android:id="@+id/tvDb"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/textPrimary"
+                android:layout_gravity="center"
+                android:layout_marginTop="-65dp" />
+
+            <TextView
+                android:id="@+id/tvDbUnit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="db"
+                android:textSize="15sp"
+                android:textColor="@color/textSecondary"
+                android:layout_gravity="center" />
+
+            <Button
+                android:id="@+id/btnStartTest"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:background="@drawable/round_button"
+                android:text="Start Test"
+                android:textColor="@color/white"
+                android:textAllCaps="false"
+                android:textSize="17sp"
+                android:padding="14dp" />
+
+            <TextView
+                android:id="@+id/tvResult"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:textSize="18sp"
+                android:textColor="@color/textPrimary"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnContinue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/round_button"
+                android:text="Continue"
+                android:textColor="@color/white"
+                android:padding="12dp"
+                android:textAllCaps="false"
+                android:textSize="17sp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SampleTaskApp</string>
+    <string name="start_sample_task">Start Sample Task</string>
+</resources>
